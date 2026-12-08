@@ -1,0 +1,12 @@
+Subject: Fundamentals of Computer Science (26CSE0107)
+Student Name: Bhavya Kapoor
+Roll No.: 2610990756
+Faculty: Dr. Sunil Gupta (Assistant Professor, CSE)
+Practical No.: 6
+File(s) Included: Practical_6.sh, demand_paging.c, malloc_threshold.c, sbrk_demo.c
+
+Aim:
+Implement Linux memory management commands: Overview, free, vmstat, Memory Allocation System Calls (malloc, sbrk). Analyze how memory is allocated and utilized by running processes.
+
+Relevant Details / Concepts Covered:
+Analyzes Linux virtual memory telemetry (free -h, vmstat 1 3), heap expansion via sbrk() (sbrk_demo.c), glibc malloc() brk vs. mmap threshold behavior (malloc_threshold.c), and lazy allocation / demand paging (demand_paging.c) inspected via /proc/<PID>/maps and pmap.

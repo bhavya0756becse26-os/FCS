@@ -1,0 +1,12 @@
+Subject: Fundamentals of Computer Science (26CSE0107)
+Student Name: Bhavya Kapoor
+Roll No.: 2610990756
+Faculty: Dr. Sunil Gupta (Assistant Professor, CSE)
+Practical No.: 3
+File(s) Included: Practical_3.sh
+
+Aim:
+Execute Directory-oriented commands: cd, pwd, mkdir, rmdir and their options.
+
+Relevant Details / Concepts Covered:
+Demonstrates logical vs. physical path resolution (pwd -L, pwd -P with symbolic links), directory traversal (cd, cd .., cd -, cd ~), nested directory creation with permissions (mkdir -pm 755, mkdir -pv), and safe empty directory removal (rmdir -pv).

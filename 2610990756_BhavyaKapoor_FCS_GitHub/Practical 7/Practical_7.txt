@@ -1,0 +1,12 @@
+Subject: Fundamentals of Computer Science (26CSE0107)
+Student Name: Bhavya Kapoor
+Roll No.: 2610990756
+Faculty: Dr. Sunil Gupta (Assistant Professor, CSE)
+Practical No.: 7
+File(s) Included: Practical_7.sh
+
+Aim:
+To understand the basic concepts of version control and perform fundamental Git operations such as repository creation, staging, committing, and viewing commit history.
+
+Relevant Details / Concepts Covered:
+Covers Git installation, global identity configuration (git config), initializing a repository (git init), checking file states (git status), staging (git add), committing (git commit), reviewing changes (git diff), and inspecting history (git log --oneline, git log --stat).

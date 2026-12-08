@@ -1,0 +1,12 @@
+Subject: Fundamentals of Computer Science (26CSE0107)
+Student Name: Bhavya Kapoor
+Roll No.: 2610990756
+Faculty: Dr. Sunil Gupta (Assistant Professor, CSE)
+Practical No.: 8
+File(s) Included: Practical_8.sh
+
+Aim:
+To learn and execute basic Linux command-line operations for file management, directory navigation, file viewing, and obtaining command help through the terminal.
+
+Relevant Details / Concepts Covered:
+Practices CLI directory navigation (pwd, ls -la, ls -R, cd), file/folder creation (mkdir -p, touch), file manipulation (cp, mv, rm -i, rmdir), content inspection (cat -n, head, tail, less), and built-in help (whatis, --help, man -k).

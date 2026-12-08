@@ -1,0 +1,12 @@
+Subject: Fundamentals of Computer Science (26CSE0107)
+Student Name: Bhavya Kapoor
+Roll No.: 2610990756
+Faculty: Dr. Sunil Gupta (Assistant Professor, CSE)
+Practical No.: 13
+File(s) Included: Practical_13.sh
+
+Aim:
+To analyze computer system performance by monitoring CPU utilization, memory usage, disk activity, and running processes using Linux system monitoring commands such as top, htop, vmstat, iostat, and free.
+
+Relevant Details / Concepts Covered:
+Evaluates Linux system performance metrics including CPU utilization, runnable processes, RAM/swap consumption, and block device disk I/O throughput using top, htop, vmstat, iostat (sysstat), and free -h.

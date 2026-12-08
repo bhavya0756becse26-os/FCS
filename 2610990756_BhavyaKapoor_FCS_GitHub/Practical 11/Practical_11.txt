@@ -1,0 +1,12 @@
+Subject: Fundamentals of Computer Science (26CSE0107)
+Student Name: Bhavya Kapoor
+Roll No.: 2610990756
+Faculty: Dr. Sunil Gupta (Assistant Professor, CSE)
+Practical No.: 11
+File(s) Included: Practical_11.sh
+
+Aim:
+To create and configure a cloud-based virtual machine and perform basic Linux operations on the virtual machine.
+
+Relevant Details / Concepts Covered:
+Provisions an Ubuntu 22.04 LTS cloud VM ('cloud-lab-vm') on Google Cloud Compute Engine, connects via browser SSH, and runs directory, file, user, memory (free -h), disk (df -h), and kernel (uname -a) inspection commands.

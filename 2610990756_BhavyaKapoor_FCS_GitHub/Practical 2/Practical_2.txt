@@ -1,0 +1,12 @@
+Subject: Fundamentals of Computer Science (26CSE0107)
+Student Name: Bhavya Kapoor
+Roll No.: 2610990756
+Faculty: Dr. Sunil Gupta (Assistant Professor, CSE)
+Practical No.: 2
+File(s) Included: Practical_2.sh
+
+Aim:
+Basic Commands of Linux OS: Navigation (ls, cd), File manipulation (cp, mv, rm), and Viewing (cat, less), whereis, whatis and their options.
+
+Relevant Details / Concepts Covered:
+Demonstrates Linux filesystem navigation (pwd, ls -la, cd), file manipulation (cp -v, mv -v, rm -r -i), text viewing (cat -n, less), and binary/manual lookup (whereis, whatis).

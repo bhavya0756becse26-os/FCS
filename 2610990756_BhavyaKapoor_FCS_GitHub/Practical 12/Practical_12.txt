@@ -1,0 +1,12 @@
+Subject: Fundamentals of Computer Science (26CSE0107)
+Student Name: Bhavya Kapoor
+Roll No.: 2610990756
+Faculty: Dr. Sunil Gupta (Assistant Professor, CSE)
+Practical No.: 12
+File(s) Included: Practical_12.sh
+
+Aim:
+To understand the concept of virtualization by creating and using a virtual machine in a virtualization environment.
+
+Relevant Details / Concepts Covered:
+Demonstrates host-guest virtualization using Oracle VM VirtualBox by provisioning an 'Ubuntu-Lab' VM (2 GB RAM, 20 GB dynamically allocated VDI disk) and verifying guest OS execution with lsb_release, nproc, uname, free, and basic file commands.

@@ -1,0 +1,12 @@
+Subject: Fundamentals of Computer Science (26CSE0107)
+Student Name: Bhavya Kapoor
+Roll No.: 2610990756
+Faculty: Dr. Sunil Gupta (Assistant Professor, CSE)
+Practical No.: 5
+File(s) Included: Practical_5.sh, exec_demo.c, fork_demo.c, wait_demo.c
+
+Aim:
+Write programs to create and manage processes using system calls such as fork(), exec(), and wait(). Study parent-child relationships and process lifecycle behavior in Linux.
+
+Relevant Details / Concepts Covered:
+Implements POSIX process creation (fork_demo.c), process image replacement via execlp() (exec_demo.c), and parent-child synchronization with exit status inspection via wait()/WIFEXITED/WEXITSTATUS (wait_demo.c), verified with ps -ef.

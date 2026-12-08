@@ -1,0 +1,12 @@
+Subject: Fundamentals of Computer Science (26CSE0107)
+Student Name: Bhavya Kapoor
+Roll No.: 2610990756
+Faculty: Dr. Sunil Gupta (Assistant Professor, CSE)
+Practical No.: 9
+File(s) Included: Practical_9.sh
+
+Aim:
+To create and manage a GitHub repository and synchronize local and remote repositories using basic Git commands.
+
+Relevant Details / Concepts Covered:
+Demonstrates creating a remote GitHub repository, linking it with git remote add origin, pushing with upstream tracking (git push -u origin main), cloning into a secondary workspace (git clone), pushing remote updates, and synchronizing back via git pull.

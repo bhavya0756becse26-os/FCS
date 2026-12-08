@@ -1,0 +1,12 @@
+Subject: Fundamentals of Computer Science (26CSE0107)
+Student Name: Bhavya Kapoor
+Roll No.: 2610990756
+Faculty: Dr. Sunil Gupta (Assistant Professor, CSE)
+Practical No.: 1
+File(s) Included: Makefile, Practical_1.sh, add.c, calc.h, hello.c, main.c, mul.c, sub.c
+
+Aim:
+Installation: Configuration & Customization of Linux; Introduction to GCC compiler: Basics of GCC, Compilation of program, Execution of program; Time stamping, Automating the execution using Makefile.
+
+Relevant Details / Concepts Covered:
+Covers installing Ubuntu Linux on Oracle VM VirtualBox, installing build-essential (GCC & Make), executing the 4 stages of GCC compilation (-E, -S, -c, linking), inspecting/updating file timestamps (stat, ls -lu, ls -lc, touch -a/-m), and automating multi-file C builds using Makefile.

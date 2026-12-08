@@ -1,0 +1,12 @@
+Subject: Fundamentals of Computer Science (26CSE0107)
+Student Name: Bhavya Kapoor
+Roll No.: 2610990756
+Faculty: Dr. Sunil Gupta (Assistant Professor, CSE)
+Practical No.: 4
+File(s) Included: Practical_4.sh
+
+Aim:
+Execute the basic and user status commands like: su, sudo, man, help, history, who, whoami, id, uname, uptime, free, tty, cal, date, hostname, reboot, clear and their options.
+
+Relevant Details / Concepts Covered:
+Covers user identity and sessions (whoami, id, who -H, tty), privilege escalation (su, sudo -l), system telemetry (uname -a, uptime -p, free -h, hostname -I, date, cal), documentation and history (man, help -d, history), and terminal/power management (clear, reboot).

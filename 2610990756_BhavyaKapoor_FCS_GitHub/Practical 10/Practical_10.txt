@@ -1,0 +1,12 @@
+Subject: Fundamentals of Computer Science (26CSE0107)
+Student Name: Bhavya Kapoor
+Roll No.: 2610990756
+Faculty: Dr. Sunil Gupta (Assistant Professor, CSE)
+Practical No.: 10
+File(s) Included: Practical_10.sh
+
+Aim:
+To understand the basic concepts of cloud computing, including cloud service models (IaaS, PaaS, SaaS) and deployment models through hands-on activities.
+
+Relevant Details / Concepts Covered:
+Compares IaaS (Google Compute Engine), PaaS (Google App Engine), and SaaS (Google Docs) along with Public, Private, Hybrid, and Community deployment models, including SSH commands executed on the Ubuntu cloud VM 'cloud-lab'.
